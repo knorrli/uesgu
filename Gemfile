@@ -5,7 +5,7 @@ gem "rails", "~> 8.1.4"
 # The modern asset pipeline for Rails [https://github.com/rails/propshaft]
 gem "propshaft"
 # Use postgresql as the database for Active Record
-gem "pg", "~> 1.6"
+gem "pg", "~> 1.7"
 # Use the Puma web server [https://github.com/puma/puma]
 gem "puma", ">= 5.0"
 # Use JavaScript with ESM import maps [https://github.com/rails/importmap-rails]
@@ -31,7 +31,7 @@ gem "bootsnap", require: false
 gem "thruster", require: false
 
 # I18n
-gem "rails-i18n", "~> 8.1.0"
+gem "rails-i18n", "~> 8.1.2"
 
 # Genres and Tags for Events
 gem "acts-as-taggable-on"
@@ -77,7 +77,7 @@ group :test do
   # Ferrum — no chromedriver/Selenium binary or downloaded browser to manage.
   gem "capybara"
   gem "cuprite"
-  gem "minitest", "~> 6.0"
+  gem "minitest", "~> 6.1"
   gem "minitest-mock"
 end
 
